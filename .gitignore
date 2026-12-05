@@ -1,2 +1,15 @@
+﻿# Arquivos gerados pela compilação
 bin/
 obj/
+Debug/
+Release/
+
+# Arquivos temporários
+*.o
+*.exe
+*.out
+*.log
+
+# Arquivos de configuração pessoais
+*.layout
+*.depend
